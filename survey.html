@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Survey - Arts & Culture</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f2f2f2;
+    }
+
+    header {
+      background-color: #4a148c;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    main {
+      padding: 30px 20px;
+      max-width: 800px;
+      margin: 30px auto;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    p {
+      font-size: 17px;
+      margin: 20px 0 10px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    label {
+      margin: 5px 0;
+      display: block;
+      font-size: 15px;
+      color: #444;
+    }
+
+    input[type="text"] {
+      padding: 10px;
+      font-size: 15px;
+      width: 100%;
+      margin-top: 5px;
+      margin-bottom: 20px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      margin-right: 8px;
+    }
+
+    button {
+      background-color: #4caf50;
+      color: white;
+      padding: 12px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #388e3c;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 20px 15px;
+      }
+
+      button {
+        width: 100%;
+      }
+    }
+    nav {
+  background-color: #4a148c;
+  padding: 10px 0;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: bold;
+  padding: 8px 12px;
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 5px;
+}
+
+nav ul li a:hover {
+  background-color: #6a1b9a;
+  color: #fffacd;
+}
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Arts & Culture Survey</h1>
+  </header>
+
+  <section>
+    <nav>
+  <ul>
+    <li><a href="arts_and_culture.html">Home</a></li>
+    <li><a href="about_page.html">About Page</a></li>
+    <li><a href="survey.html">Survey</a></li>
+    <li><a href="feedback.html">Feedback</a></li>
+  </ul>
+</nav>
+
+  </section>
+  <main>
+    <form>
+      <p>1. How interested are you in exploring different forms of art?</p>
+      <label><input type="radio" name="interest-level" value="Very Interested"> Very Interested</label>
+      <label><input type="radio" name="interest-level" value="Somewhat Interested"> Somewhat Interested</label>
+      <label><input type="radio" name="interest-level" value="Neutral"> Neutral</label>
+      <label><input type="radio" name="interest-level" value="Not Interested"> Not Interested</label>
+
+      <p>2. Which art forms do you prefer?</p>
+      <label><input type="checkbox" name="art-form" value="Music"> Music</label>
+      <label><input type="checkbox" name="art-form" value="Instruments"> Instruments</label>
+      <label><input type="checkbox" name="art-form" value="Dance"> Dance</label>
+      <label><input type="checkbox" name="art-form" value="Painting"> Painting</label>
+      <label><input type="checkbox" name="art-form" value="Theatre"> Theatre</label>
+      <label><input type="checkbox" name="art-form" value="Sculpture"> Sculpture</label>
+      <label><input type="checkbox" name="art-form" value="Culinary"> Culinary</label>
+      <label><input type="checkbox" name="art-form" value="Travelling"> Travelling</label>
+
+      <p>3. How often do you explore art content online?</p>
+      <label><input type="radio" name="online-frequency" value="Daily"> Daily</label>
+      <label><input type="radio" name="online-frequency" value="Weekly"> Weekly</label>
+      <label><input type="radio" name="online-frequency" value="Occasionally"> Occasionally</label>
+
+      <p>4. Are you part of any art club, group, or community?</p>
+      <label><input type="radio" name="community-member" value="Yes"> Yes</label>
+      <label><input type="radio" name="community-member" value="No"> No</label>
+
+      <p>5. Do you feel that engaging in art improves your mental well-being?</p>
+      <label><input type="radio" name="mental-health" value="Yes"> Yes</label>
+      <label><input type="radio" name="mental-health" value="No"> No</label>
+      <label><input type="radio" name="mental-health" value="Sometimes"> Sometimes</label>
+
+      <p>6. Mention your inspiration for your love for art:</p>
+      <input type="text" name="inspiration" placeholder="E.g., Family, Teachers, Artists...">
+
+      <button type="submit">Submit</button>
+    </form>
+  </main>
+
+</body>
+</html>

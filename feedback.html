@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Feedback</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #cedcf2, #7f89a0);
+      color: #2c3e50;
+    }
+
+    nav {
+      background-color: #4a148c;
+      padding: 10px 0;
+      margin-bottom: 20px;
+    }
+
+    nav ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    nav ul li {
+      display: inline-block;
+      margin: 0 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: bold;
+      padding: 8px 12px;
+      transition: background-color 0.3s, color 0.3s;
+      border-radius: 5px;
+    }
+
+    nav ul li a:hover {
+      background-color: #6a1b9a;
+      color: #fffacd;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 42px;
+      font-family: 'Georgia', serif;
+      color: #2c3e50;
+      text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.2);
+      margin: 30px 0;
+    }
+
+    form {
+      max-width: 700px;
+      margin: auto;
+      padding: 30px;
+      background-color: #ffffffdd;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    }
+
+    label {
+      display: block;
+      margin-top: 20px;
+      font-size: 16px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea,
+    select,
+    input[type="range"] {
+      width: 100%;
+      padding: 12px;
+      margin-top: 8px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+      background-color: #f9f9f9;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    .rating-options label,
+    .informative label,
+    .recommendation label,
+    .follow-up label {
+      font-weight: normal;
+      margin-right: 15px;
+      display: inline-block;
+      font-size: 14px;
+    }
+
+    .recommendation span {
+      font-weight: bold;
+      margin-left: 10px;
+    }
+
+    button {
+      display: block;
+      margin: 30px auto 0;
+      padding: 12px 30px;
+      background-color: #e74c3c;
+      color: white;
+      border: none;
+      border-radius: 50px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    button:hover {
+      background-color: #c0392b;
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 600px) {
+      form {
+        padding: 20px;
+      }
+
+      button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+
+
+<h1>Feedback</h1>
+<nav>
+  <ul>
+    <li><a href="arts_and_culture.html">Home</a></li>
+    <li><a href="about_page.html">About Page</a></li>
+    <li><a href="survey.html">Survey</a></li>
+    <li><a href="feedback.html">Feedback</a></li>
+  </ul>
+</nav>
+
+<form>
+  <label for="Name">Full Name:</label>
+  <input type="text" id="Name" name="Name" placeholder="Enter your full name" required>
+
+  <label for="email">Email Address:</label>
+  <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+
+  <label>How did you feel about the Web Page?</label>
+  <div class="rating-options">
+    <label><input type="radio" name="rating" value="5" required> 5: Excellent</label>
+    <label><input type="radio" name="rating" value="4"> 4: Good</label>
+    <label><input type="radio" name="rating" value="3"> 3: Average</label>
+    <label><input type="radio" name="rating" value="2"> 2: Poor</label>
+    <label><input type="radio" name="rating" value="1"> 1: Very Poor</label>
+  </div>
+
+  <label>How informative was the Web Page?</label>
+  <div class="informative">
+    <label><input type="radio" name="informative" value="5" required> 5: Excellent</label>
+    <label><input type="radio" name="informative" value="4"> 4: Good</label>
+    <label><input type="radio" name="informative" value="3"> 3: Average</label>
+    <label><input type="radio" name="informative" value="2"> 2: Poor</label>
+    <label><input type="radio" name="informative" value="1"> 1: Very Poor</label>
+  </div>
+
+  <label for="recommend">Likelihood to recommend this site (1 - Not at all, 10 - Definitely)</label>
+  <div class="recommendation">
+    <input type="range" id="recommend" name="recommend" min="1" max="10" value="5"
+           oninput="document.getElementById('rangeValue').textContent = this.value;">
+    <span id="rangeValue">5</span>/10
+  </div>
+
+  <label for="like">What did you like most about the Web Page?</label>
+  <textarea id="like" name="like" rows="3" placeholder="Your favorite part..." required></textarea>
+
+  <label for="improve">Suggestions for improvement:</label>
+  <textarea id="improve" name="improve" rows="4" placeholder="How can we improve?" required></textarea>
+
+  <label>Would you like to be contacted for follow-up?</label>
+  <div class="follow-up">
+    <label><input type="radio" name="followup" value="yes" required> Yes</label>
+    <label><input type="radio" name="followup" value="no"> No</label>
+  </div>
+
+  <button type="submit">Submit Feedback</button>
+</form>
+
+</body>
+</html>
